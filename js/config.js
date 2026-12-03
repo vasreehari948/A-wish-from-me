@@ -68,7 +68,7 @@ export const CONFIG = {
 
   // ---------- FINAL WISH (shown after the cake) ----------
   finalWish:
-    "Hapy Brthday, {gauri}!🤌🤍\n\nI hope this little world brings you a few smiles and makes your special day even more memorable.\n\nYou deserve all the happiness, laughter and beautiful moments life has to offer.\n\nKeep shining and keep being you.\n\nHappy Birthday! ❤️.\n\nIth ninak ishtamayenkil ith ninak ayach thann aa aalod ee website kandu theernnapol nthan thonniyenn parayanam tta plss.. parayum enn vicharikkunnu.🤌🤍."
+    "Hapy Brthday, {gauri}!🤌🤍\n\nI hope this little world brings you a few smiles and makes your special day even more memorable.\n\nYou deserve all the happiness, laughter and beautiful moments life has to offer.\n\nKeep shining and keep being you.\n\nHappy Birthday! ❤️.\n\nIth ninak ishtamayenkil ith ninak ayach thann aa aalod ee website kandu theernnapol nthan thonniyenn parayanam tta plss.. parayum enn vicharikkunnu.🤌🤍.",
 
   // ---------- CAKE & CELEBRATION LOOK ----------
   cake: {
