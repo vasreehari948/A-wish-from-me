@@ -60,7 +60,7 @@ export const CONFIG = {
     },
     secretLetter: {
       title: "A Secret Letter",
-      text: "Dear {name},\n\nI wanted to hide something here, just for you: thank you for being exactly who you are.\n\nThe world is a little brighter with you in it.",
+      text: "Dear {gauri},\n\nI wanted to hide something here, just for you: thank you for being exactly who you are.\n\nThe world is a little brighter with you in it.",
     },
     memoryWall: { title: "The Memory Wall", text: "Tap a memory to hear its song." },
     unlocked: "Something is glowing in the distance... follow the golden light to the Birthday Garden.",
