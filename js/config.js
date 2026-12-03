@@ -4,11 +4,11 @@
 //  {name} is replaced with `name` below wherever it appears.
 // ============================================================
 export const CONFIG = {
-  name: "{Gauri}",
+  name: "Gauri",
   title: "A Little World Made Just for You",
-  subtitle: "A birthday surprise for {Gauriiii..}who this sent for you",
+  subtitle: "A birthday wish for you from me",
   welcome:
-    "Hey {cutiee}! Someone has created a little world just for you. Take your time, explore every corner and discover the surprises waiting for you.",
+    "Hey cutiee! Someone has created a little world just for you. Take your time, explore every corner and discover the surprises waiting for you.",
 
   // ---------- AUDIO (mp3 / wav / ogg all work) ----------
   audio: {
@@ -60,7 +60,7 @@ export const CONFIG = {
     },
     secretLetter: {
       title: "A Secret Letter",
-      text: "Dear {gauri},\n\nI wanted to hide something here, just for you: thank you for being exactly who you are.\n\nThe world is a little brighter with you in it.",
+      text: "Dear gauri,\n\nI wanted to hide something here, just for you: thank you for being exactly who you are.\n\nThe world is a little brighter with you in it.",
     },
     memoryWall: { title: "The Memory Wall", text: "Tap a memory to hear its song." },
     unlocked: "Something is glowing in the distance... follow the golden light to the Birthday Garden.",
@@ -68,7 +68,7 @@ export const CONFIG = {
 
   // ---------- FINAL WISH (shown after the cake) ----------
   finalWish:
-    "Hapy Brthday, {gauri}!🤌🤍\n\nI hope this little world brings you a few smiles and makes your special day even more memorable.\n\nYou deserve all the happiness, laughter and beautiful moments life has to offer.\n\nKeep shining and keep being you.\n\nHappy Birthday! ❤️.\n\nIth ninak ishtamayenkil ith ninak ayach thann aa aalod ee website kandu theernnapol nthan thonniyenn parayanam tta plss.. parayum enn vicharikkunnu.🤌🤍.",
+    "Hapy Brthday, gauri!🤌🤍\n\nI hope this little world brings you a few smiles and makes your special day even more memorable.\n\nYou deserve all the happiness, laughter and beautiful moments life has to offer.\n\nKeep shining and keep being you.\n\nHappy Birthday! ❤️.\n\nIth ninak ishtamayenkil ith ninak ayach thann aa aalod ee website kandu theernnapol nthan thonniyenn parayanam tta plss.. parayum enn vicharikkunnu.🤌🤍.",
 
   // ---------- CAKE & CELEBRATION LOOK ----------
   cake: {
