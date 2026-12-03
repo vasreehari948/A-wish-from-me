@@ -4,7 +4,7 @@
 //  {name} is replaced with `name` below wherever it appears.
 // ============================================================
 export const CONFIG = {
-  name: "{Gauri}"
+  name: "{Gauri}",
   title: "A Little World Made Just for You",
   subtitle: "A birthday surprise for {Gauriiii..}who this sent for you",
   welcome:
