@@ -4,9 +4,9 @@ import { AudioManager } from "./audio.js";
 import { buildWorld, QUALITY } from "./world.js";
 
 const $ = (s) => document.querySelector(s);
-const T = (s) => (s || "").replaceAll("{name}", cfg.name);
+const T = (s) => (s || "").replaceAll("gauri", cfg.name);
 const isTouch = matchMedia("(pointer:coarse)").matches || "ontouchstart" in window;
-const SAVE = "gauriWorld.v1";
+const SAVE = "welcome gauri.v1";
 
 /* ---------------- persistent state ---------------- */
 let S = { envelope: false, stars: [false, false, false], viewed: [], gift: false, secrets: [], done: [], unlocked: false, final: false, quality: null };
