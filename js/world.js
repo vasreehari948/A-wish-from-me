@@ -78,8 +78,8 @@ function makeTextures(name) {
   T.sign = ctex(512, 256, (g, w, h) => {
     g.fillStyle = "#e9d3b0"; g.fillRect(0, 0, w, h);
     g.strokeStyle = "#8a5a3a"; g.lineWidth = 10; g.strokeRect(8, 8, w - 16, h - 16);
-    g.fillStyle = "#6a3b3f"; g.textAlign = "center"; g.font = "italic 56px Georgia, serif"; g.fillText("Welcome to", w / 2, 95);
-    g.font = "bold 84px Georgia, serif"; g.fillText(name + "'s World", w / 2, 185);
+    g.fillStyle = "#6a3b3f"; g.textAlign = "center"; g.font = "italic 56px Georgia, serif"; g.fillText("Welcome ", w / 2, 95);
+    g.font = "bold 84px Georgia, serif"; g.fillText(name , w / 2, 185);
   });
 }
 
