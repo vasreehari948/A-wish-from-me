@@ -40,7 +40,7 @@ export const CONFIG = {
   messages: {
     envelope: {
       title: "The First Clue",
-      text: "Hello {shibu}!\n\nThis little world is full of small surprises. Three glowing stars are hiding in the garden: one by the water, one behind the memory wall, and one far beyond the heart tree.\n\nFind them all, and see what else is waiting for you.",
+      text: "Hello shibuuu!\n\nThis little world is full of small surprises. Three glowing stars are hiding in the garden: one by the water, one behind the memory wall, and one far beyond the heart tree.\n\nFind them all, and see what else is waiting for you.",
     },
     stars: [
       { title: "Star of Smiles",   text: "Your smile has a way of making ordinary days feel special." },
@@ -57,7 +57,7 @@ export const CONFIG = {
     },
     heartTree: {
       title: "The Heart Tree",
-      text: "Some people are like this tree: they hold a little bit of light for everyone around them.\n\nThat's you, {gauri..}.",
+      text: "Some people are like this tree: they hold a little bit of light for everyone around them.\n\nThat's you, gauri...",
     },
     secretLetter: {
       title: "A Secret Letter",
