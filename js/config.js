@@ -5,6 +5,7 @@
 // ============================================================
 export const CONFIG = {
   name: "Gauri",
+  profilePhoto: "assets/images/photo1.png",
   title: "A Little World Made Just for You",
   subtitle: "A birthday wish for you from me",
   welcome:
