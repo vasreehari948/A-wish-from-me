@@ -57,7 +57,6 @@ setTimeout(() => { target = 1; }, 6000);   // never hang on a slow/missing image
 /* ---------------- start screen ---------------- */
 $("#startTitle").textContent = cfg.title;
 $("#startSub").textContent = T(cfg.subtitle);
-$("#avatar").src = cfg.profilePhoto; $("#welcomeAvatar");
 $("#welcomeText").textContent = T(cfg.welcome);
 document.title = cfg.title;
 if (isTouch) document.body.classList.add("touch");
