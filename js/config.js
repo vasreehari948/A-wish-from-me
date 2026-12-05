@@ -40,7 +40,7 @@ export const CONFIG = {
   messages: {
     envelope: {
       title: "The First Clue",
-      text: "Hello shibuuu!\n\nThis little world is full of small surprises. Three glowing stars are hiding in the garden: one by the water, one behind the memory wall, and one far beyond the heart tree.\n\nFind them all, and see what else is waiting for you.",
+      text: "Hello shibuuu!👋\n\nThis little world is full of small surprises. Three glowing stars are hiding in the garden: one by the water, one behind the memory wall, and one far beyond the heart tree.\n\nFind them all, and see what else is waiting for you.",
     },
     stars: [
       { title: "Star of Smiles",   text: "Your smile has a way of making ordinary days feel special." },
@@ -49,7 +49,7 @@ export const CONFIG = {
     ],
     gift: {
       title: "The Secret Box",
-      text: "You found it! \n\nInside this box is a wish: may this year bring you calm mornings, brave adventures and people who make you feel at home.",
+      text: "You found it🫣! \n\nInside this box is a wish: may this year bring you calm mornings, brave adventures and people who make you feel at home. Ippo 🫵 backil oru 🍰 indonn nokkiye😁",
     },
     secretBench: {
       title: "A Quiet Bench",
@@ -61,7 +61,7 @@ export const CONFIG = {
     },
     secretLetter: {
       title: "A Secret Letter",
-      text: "Dear gauri,\n\nI wanted to hide something here, just for you: thank you for being exactly who you are.\n\nThe world is a little brighter with you in it.",
+      text: "gauri😹,\n\nI wanted to hide something here, just for you: thank you for being exactly who you are.\n\nThe world is a little brighter with you in it.",
     },
     memoryWall: { title: "The Memory Wall", text: "Tap a memory to hear its song." },
     unlocked: "Something is glowing in the distance... follow the golden light to the Birthday Garden.",
